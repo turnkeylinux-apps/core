@@ -1,4 +1,4 @@
-turnkey-core-19.1 (1) UNRELEASED; urgency=medium
+turnkey-core-19.1 (1) turnkey; urgency=medium
 
   * Download smaller ISO images and Proxmox templates. Zstandard compresses
     the image, and Webmin's theme and modules each ship as a single copy.
@@ -7,7 +7,7 @@ turnkey-core-19.1 (1) UNRELEASED; urgency=medium
   * Refresh only security repositories when installing first-boot
     security updates.
 
- -- Liraz Siri <liraz@liraz.org>  Mon, 30 Nov 2026 18:46:23 +0800
+ -- Liraz Siri <liraz@liraz.org>  Wed, 02 Dec 2026 20:19:02 +0800
 
 turnkey-core-19.0.5 (1) turnkey; urgency=medium
 
