@@ -1,5 +1,9 @@
 turnkey-core-19.1 (1) UNRELEASED; urgency=medium
 
+  * Download smaller ISO images and Proxmox templates. Zstandard compresses
+    the image, and Webmin's theme and modules each ship as a single copy.
+  * Start a backup from the configuration console. Check what is needed to
+    set up backup storage and review restore details before proceeding.
   * Refresh only security repositories when installing first-boot
     security updates.
 
